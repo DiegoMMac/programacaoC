@@ -1,10 +1,32 @@
 #include <stdio.h>
 
+void cavalo(movimento){
+
+    switch(movimento){
+
+        case 1:
+
+            for(int direcao1 = 1; direcao1 <= 1; direcao1++)
+            {
+                for(int direcao2 = 1; direcao2 <= 2; direcao2++)
+                {
+                    printf("Cima\n");
+
+                }
+                printf("Direita\n");
+            }
+            printf("\n");
+
+        break;
+
+    }
+}
+
 int main(){
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Cima\n");
 
@@ -13,9 +35,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Cima\n");
 
@@ -24,9 +46,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Baixo\n");
 
@@ -35,9 +57,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Baixo\n");
 
@@ -47,9 +69,9 @@ int main(){
     printf("\n");
 
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Esquerda\n");
 
@@ -58,9 +80,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Esquerda\n");
 
@@ -69,9 +91,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Direita\n");
 
@@ -80,9 +102,9 @@ int main(){
     }
     printf("\n");
 
-    for(int movimento1 = 1; movimento1 <= 1; movimento1++)
+    for(int direcao1 = 1; direcao1 <= 1; direcao1++)
     {
-        for(int movimento2 = 1; movimento2 <= 2; movimento2++)
+        for(int direcao2 = 1; direcao2 <= 2; direcao2++)
         {
             printf("Direita\n");
 
